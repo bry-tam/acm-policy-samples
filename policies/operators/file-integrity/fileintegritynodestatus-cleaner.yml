@@ -5,7 +5,7 @@ object-templates-raw: |
     {{- $ndNames = append $ndNames $nd.metadata.name }}
   {{- end }}
 
-  {{- if eq len($ndNames) 0 }}
+  {{- if eq (len $ndNames) 0 }}
     {{- fail "Zero nodes found in cluster." }}
   {{- end }}
 
